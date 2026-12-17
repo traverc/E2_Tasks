@@ -1,6 +1,7 @@
 #include <Arduino.h>
 #define LED 38
-
+//Cherrice Traver
+//Exercise 3 - print and blink tasks with same priority, pinned to different cores
 
 // put function declarations or global variables here:
 // Task handles (optional, useful if you need to pause, resume, or delete tasks later)
