@@ -10,6 +10,7 @@ TaskHandle_t Task2Handle = NULL;
 
 
 // Task 1: Runs on Core 0
+//This task just prints "Core 0 doing the print tasks" to the monitor every second
 void printTask(void *pvParameters) {
   while (1) { // Infinite loop required for FreeRTOS tasks
     Serial.print("[Core ");
